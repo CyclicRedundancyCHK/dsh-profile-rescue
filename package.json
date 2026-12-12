@@ -1,0 +1,23 @@
+{
+  "name": "dsh-profile-rescue",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline DSH profile triage and recovery copies, delivered as a single local HTML file.",
+  "author": "CyclicRedundancyCHK",
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/check.test.js",
+    "test:browser": "node test/browser.mjs",
+    "test:dsh": "node test/dsh.mjs"
+  },
+  "dependencies": {
+    "js-yaml": "4.3.3",
+    "yaml": "2.9.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.0"
+  }
+}
